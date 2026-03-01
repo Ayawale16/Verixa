@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <link rel="stylesheet" href="/public.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="login-box">
+        <div class="logo">Verixa</div>
+
+        <% if (typeof error !== "undefined") { %>
+            <div class="error"><%= error %></div>
+        <% } %>
+
+        <form action="/login" method="POST">
+            <input type="email" name="email" placeholder="Phone number, username, or email" required />
+            <input type="password" name="password" placeholder="Password" required />
+            <button type="submit">Log In</button>
+        </form>
+
+        <div class="divider">OR</div>
+
+        <a href="#" class="forgot">Forgot password?</a>
+    </div>
+
+    <div class="signup-box">
+        Don't have an account?
+        <a href="/register">Sign up</a>
+    </div>
+
+</div>
+   
+</body>
+</html>

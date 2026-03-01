@@ -1,0 +1,94 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    border-radius: 12px;   /* 👈 makes everything curved */
+}
+
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 350px;
+}
+
+/* Login box */
+.login-box {
+    background: white;
+    border: 1px solid #dbdbdb;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Logo */
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #dbdbdb;
+    background: #fafafa;
+    outline: none;
+    border-radius: 999px; /* 👈 fully rounded input */
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0095f6;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 999px; /* 👈 pill button */
+}
+
+button:hover {
+    background-color: #007ed6;
+}
+
+/* Divider */
+.divider {
+    margin: 20px 0;
+    font-size: 12px;
+    color: #8e8e8e;
+}
+
+/* Forgot password */
+.forgot {
+    font-size: 12px;
+    color: #00376b;
+    text-decoration: none;
+}
+
+/* Signup box */
+.signup-box {
+    background: white;
+    border: 1px solid #dbdbdb;
+    padding: 20px;
+    text-align: center;
+    margin-top: 12px;
+    border-radius: 12px;
+}
+
+/* Error message */
+.error {
+    color: red;
+    font-size: 13px;
+    margin-bottom: 10px;
+}

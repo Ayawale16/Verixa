@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home • AuthVault</title>
+    <link rel="stylesheet" href="/home.css">
+</head>
+<body>
+
+<!-- 🔹 Navbar -->
+<nav class="navbar">
+    <div class="logo">Verixa</div>
+    <ul>
+        <li><a href="/home">Home</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<!-- 🔹 Welcome Section -->
+<div class="welcome">
+    <h2>Welcome, <%= user.name %> </h2>
+</div>
+
+<!-- 🔹 Product Cards Section -->
+<div class="card-container">
+
+    <div class="card">
+       <img src="/image/jbl headphone.png" alt="Headphones">
+        <h3> JBL Headphones</h3>
+        <p>₹4,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71vFKBpKakL._AC_UL320_.jpg">
+        <h3>Macbook Air</h3>
+        <p>₹79,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71HMyqG6MRL._AC_UL320_.jpg">
+        <h3>The Most Human Book </h3>
+        <p>₹499</p>
+        <button>Add to Cart</button>
+    </div>
+
+</div>
+
+</body>
+</html>
