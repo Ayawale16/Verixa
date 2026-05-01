@@ -35,6 +35,12 @@ app.get("/home", (req, res) => {
     res.render("home", { user: req.session.user });
 });
 
+app.get("/", (req, res) => {
+    if (req.session.user) {
+        return res.redirect("/home");
+    }
+    res.redirect("/login");
+});
 app.listen(port, () => {
     console.log(`Server running on port ${port}`);
 });
